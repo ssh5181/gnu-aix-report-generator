@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useSyncExternalStore } from 'react';
+import Image from 'next/image';
 import {
   BookOpen,
   CheckCircle2,
@@ -190,17 +191,36 @@ export default function AiXReportGeneratorPage() {
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-100 px-4">
         <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-lg">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-700 text-white shadow-sm">
-            <KeyRound className="h-6 w-6" />
-          </div>
-          <h1 className="mt-4 text-center text-xl font-bold text-slate-900">
+          <Image
+            src="/gnu-logo.png"
+            alt="경상국립대학교 GNU 로고"
+            width={619}
+            height={166}
+            priority
+            className="mx-auto h-auto w-44"
+          />
+          <h1 className="mt-5 text-center text-xl font-bold text-slate-900 break-keep">
             경상국립대학교 AI-X 설계 가이드
           </h1>
-          <p className="mt-1.5 text-center text-xs leading-relaxed text-slate-500">
+          <p className="mt-1.5 text-center text-xs leading-relaxed text-slate-500 break-keep">
             2026학년도 국립대학육성사업 참여 교원 전용 시스템입니다.
             <br />
             교육혁신처에서 안내받으신 <strong>참여 입장 코드</strong>를 입력해 주세요.
           </p>
+
+          <div className="mt-4 flex items-start gap-2 rounded-xl border border-blue-100 bg-blue-50 px-3.5 py-3 text-xs leading-relaxed text-blue-900 break-keep">
+            <KeyRound className="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-700" />
+            <p>
+              입장 코드는{' '}
+              <a
+                href="mailto:250993@gnu.ac.kr?subject=%5BAI-X%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%83%9D%EC%84%B1%EA%B8%B0%5D%20%EC%9E%85%EC%9E%A5%20%EC%BD%94%EB%93%9C%20%EC%8B%A0%EC%B2%AD"
+                className="font-bold text-blue-700 underline underline-offset-2 hover:text-blue-900"
+              >
+                250993@gnu.ac.kr
+              </a>
+              (담당자) 웹메일로 신청하시기 바랍니다.
+            </p>
+          </div>
 
           <form onSubmit={handleUnlock} className="mt-6 space-y-4">
             <div>
@@ -251,9 +271,14 @@ export default function AiXReportGeneratorPage() {
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-700 font-bold text-white shadow-sm">
-              AXIS
-            </div>
+            <Image
+              src="/gnu-logo.png"
+              alt="경상국립대학교 GNU 로고"
+              width={619}
+              height={166}
+              priority
+              className="h-9 w-auto shrink-0"
+            />
             <div>
               <h1 className="text-lg font-bold tracking-tight text-slate-900">
                 경상국립대학교 AI-X 교과목 개발·인증 결과보고서 자동 생성기
