@@ -193,11 +193,11 @@ export default function AiXReportGeneratorPage() {
         <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-lg">
           <Image
             src="/gnu-logo.png"
-            alt="경상국립대학교 GYEONGSANG NATIONAL UNIVERSITY"
-            width={317}
-            height={77}
+            alt="경상국립대학교 GNU 로고"
+            width={619}
+            height={166}
             priority
-            className="mx-auto h-auto w-56"
+            className="mx-auto h-auto w-44"
           />
           <h1 className="mt-5 text-center text-xl font-bold text-slate-900 break-keep">
             경상국립대학교 AI-X 설계 가이드
@@ -272,12 +272,12 @@ export default function AiXReportGeneratorPage() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5">
           <div className="flex items-center gap-3">
             <Image
-              src="/gnu-emblem.png"
-              alt="경상국립대학교 로고"
-              width={77}
-              height={77}
+              src="/gnu-logo.png"
+              alt="경상국립대학교 GNU 로고"
+              width={619}
+              height={166}
               priority
-              className="h-10 w-10 shrink-0"
+              className="h-9 w-auto shrink-0"
             />
             <div>
               <h1 className="text-lg font-bold tracking-tight text-slate-900">
