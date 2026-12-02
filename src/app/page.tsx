@@ -200,10 +200,10 @@ export default function AiXReportGeneratorPage() {
             className="mx-auto h-auto w-44"
           />
           <h1 className="mt-5 text-center text-xl font-bold text-slate-900 break-keep">
-            경상국립대학교 AI-X 설계 가이드
+            AI-X 교과목 개발·인증 가이드
           </h1>
           <p className="mt-1.5 text-center text-xs leading-relaxed text-slate-500 break-keep">
-            2026학년도 국립대학육성사업 참여 교원 전용 시스템입니다.
+            경상국립대학교 교원 전용 시스템입니다.
             <br />
             교육혁신처에서 안내받으신 <strong>참여 입장 코드</strong>를 입력해 주세요.
           </p>
@@ -281,10 +281,10 @@ export default function AiXReportGeneratorPage() {
             />
             <div>
               <h1 className="text-lg font-bold tracking-tight text-slate-900">
-                경상국립대학교 AI-X 교과목 개발·인증 결과보고서 자동 생성기
+                AI-X 교과목 개발·인증 가이드
               </h1>
               <p className="text-xs text-slate-500">
-                2026학년도 국립대학육성사업 | 교육혁신처 AXIS 교육체계 기반 HWPX 자동 조립 시스템
+                국립대학육성사업 | 교육혁신처 AXIS 교육체계 기반 HWPX 자동 조립 시스템
               </p>
             </div>
           </div>

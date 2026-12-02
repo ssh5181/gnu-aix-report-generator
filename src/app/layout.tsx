@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "경상국립대학교 AI-X 설계 가이드",
-  description: "경상국립대학교 AI-X 교과목 개발·인증 결과보고서 자동 생성기",
+  title: "AI-X 교과목 개발·인증 가이드",
+  description: "경상국립대학교 AI-X 교과목 개발·인증 결과보고서 초안을 작성하고 HWPX로 내려받는 가이드",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
